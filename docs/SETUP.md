@@ -124,13 +124,12 @@ Assist-Now-Civic-Support-System/
 │   │   │   ├── Complaint.js
 │   │   │   ├── Department.js
 │   │   │   ├── Notification.js
-│   │   │   └── Feedback.js
+│   │   │   └── Remark.js
 │   │   ├── controllers/
 │   │   │   ├── authController.js
 │   │   │   ├── complaintController.js
 │   │   │   ├── userController.js
 │   │   │   ├── departmentController.js
-│   │   │   ├── analyticsController.js
 │   │   │   └── notificationController.js
 │   │   ├── routes/
 │   │   │   ├── authRoutes.js
@@ -145,10 +144,7 @@ Assist-Now-Civic-Support-System/
 │   │   │   └── validationMiddleware.js
 │   │   ├── services/
 │   │   │   ├── aiRoutingService.js
-│   │   │   ├── emailService.js
-│   │   │   ├── smsService.js
 │   │   │   ├── pushNotificationService.js
-│   │   │   └── analyticsService.js
 │   │   ├── utils/
 │   │   │   ├── logger.js
 │   │   │   ├── responseHandler.js
